@@ -27,16 +27,6 @@ function Hero() {
       <div className="hero__leaves" aria-hidden="true" />
       <div className="container hero__inner">
         <div className="hero__text">
-          <p className="pill">
-            <svg className="flag" viewBox="0 0 30 20" aria-hidden="true">
-              <rect width="30" height="20" fill="#fff" />
-              <rect width="13" height="8" fill="#002D62" />
-              <rect x="17" y="12" width="13" height="8" fill="#002D62" />
-              <rect x="17" width="13" height="8" fill="#CE1126" />
-              <rect y="12" width="13" height="8" fill="#CE1126" />
-            </svg>
-            Producción propia · Exportación a EE. UU.
-          </p>
           <h1>
             El sabor del trópico <em>en cada bocado</em>
           </h1>
@@ -152,12 +142,12 @@ export default function App() {
           <div className="products">
             {productos.map((p) => (
               <article key={p.nombre} className="product">
-                <div
-                  className="product__img"
-                  role="img"
-                  aria-label={p.nombre}
-                  style={{ backgroundImage: `url(${img('frutas.jpg')})`, backgroundPosition: `${p.pos} 50%` }}
-                />
+                <div className="product__img" role="img" aria-label={p.nombre}>
+                  <div
+                    className="product__img-fill"
+                    style={{ backgroundImage: `url(${img('frutas.jpg')})`, backgroundPosition: `${p.pos} 85%` }}
+                  />
+                </div>
                 <div className="product__body">
                   <h3>{p.nombre}</h3>
                   <p>{p.texto}</p>
@@ -424,10 +414,7 @@ export default function App() {
             <span className="brand__mark" aria-hidden="true">🥭</span>
             TropiBites <span className="brand__rd">RD</span>
           </span>
-          <span>
-            {autoria.curso}
-            {autoria.autora && ` · ${autoria.autora}`}
-          </span>
+          {autoria.autora && <span>{autoria.autora}</span>}
           <a href="#inicio">Volver arriba ↑</a>
         </div>
       </footer>

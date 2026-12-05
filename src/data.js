@@ -2,8 +2,7 @@
 // Para cambiar un texto o una cifra, edítalo aquí.
 
 export const autoria = {
-  curso: 'Proyecto académico · Negocios Internacionales',
-  // Escribe aquí el nombre de la estudiante para que aparezca en el pie de página:
+  // Opcional: escribe aquí un nombre para que aparezca en el pie de página
   autora: '',
 }
 
