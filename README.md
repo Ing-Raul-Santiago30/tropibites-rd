@@ -29,8 +29,9 @@ Abre la dirección que aparece en la terminal (normalmente http://localhost:5173
 
 Todo el contenido está en [`src/data.js`](src/data.js). Las fotos están en `public/img/`.
 
-## Publicación
+## Publicación en Netlify
 
-Cada vez que se sube un cambio a la rama `main`, GitHub Actions compila la web y la publica en GitHub Pages (ver `.github/workflows/deploy.yml`).
+El archivo `netlify.toml` ya trae la configuración: Netlify ejecuta `npm run build` y publica la carpeta `dist`.
+Al conectar el repositorio en Netlify no hace falta cambiar nada; cada cambio subido a `main` se vuelve a publicar automáticamente.
 
 Hecho con [Vite](https://vite.dev) + [React](https://react.dev).

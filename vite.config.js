@@ -1,8 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// base './' permite publicar la web en GitHub Pages sin importar el nombre del repositorio
+// La web se publica en la raíz del dominio (Netlify)
 export default defineConfig({
   plugins: [react()],
-  base: './',
+  base: '/',
 })
